@@ -1,0 +1,30 @@
+# Git
+.git
+.gitignore
+
+# Variáveis de ambiente
+.env
+
+# Banco de dados
+*.db
+*.db-shm
+*.db-wal
+
+# Binário compilado localmente
+main
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Documentação
+README.md
